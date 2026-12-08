@@ -2,6 +2,9 @@
 
 An LLM agent that turns a plain-English request ("Rex needs a 30 minute walk at 8 and a bath at 8:15 tomorrow") into a valid pet-care schedule. It checks its own work with a deterministic verifier and never saves anything until the owner approves.
 
+## Presentation Slides
+[Presentation]([url](https://docs.google.com/presentation/d/1bt9Fa1ok_eKB9YaQ5ls-YrNWo5wQ_eX2wdcorMmj5UI/edit?usp=sharing))
+
 ## Base project
 
 This extends **PawPal+**, my Module 2 project (`ai110-module2show-pawpal-starter`). PawPal+ let a pet owner enter pets and tasks by hand, then generated a daily plan with a greedy scheduler (priority, time blocks, conflict detection, recurring tasks). Its original README is in [docs/pawpal_original_README.md](docs/pawpal_original_README.md).
